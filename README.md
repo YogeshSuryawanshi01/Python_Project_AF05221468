@@ -50,9 +50,7 @@ StudentPerformanceAnalytics/
 
 │── Student_Management.py
 
-│── Employee_payroll.py
-
-│── README.md & README2.md
+│── README.md
 
 ---
 
@@ -152,11 +150,9 @@ The Employee Payroll & Workforce Analytics System enables users to efficiently m
 
 EmployeePayrollSystem/
 
-│── main.py
+│── Employee_payroll.py
 
-│── employees.txt
-
-│── README.md
+│── README2.md
 
 ---
 
